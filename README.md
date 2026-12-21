@@ -59,4 +59,4 @@ I'm **Skotla Kranov**, an audio DSP & VST developer working at **[qware.id](http
 
 
 - 🌐 Organization: [qware.id](https://qware.id)
-- 💻 GitHub: [@skotlakranov](https://github.com/skotlakranov) *(ganti sesuai username asli)*
+- 💻 GitHub: [@skotlakranov](https://github.com/skotlakranov-gif)
